@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "built a rag"
 readme = "README.md"
 authors = [
-    { name = "sahith0", email = "gangadharinduri589@gmail.com" }
+    { name = "sahith0" }
 ]
 requires-python = ">=3.12"
 dependencies = [

@@ -20,7 +20,7 @@ ollama pull nomic-embed-text
 ollama pull qwen3:4b-instruct
 
 
-SETUP:https://github.com/sahith0/RAG.git
+SETUP:
 
     1.Clone the repository:
 
